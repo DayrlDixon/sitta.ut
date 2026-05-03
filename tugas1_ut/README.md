@@ -46,7 +46,7 @@ sitta-ut/
 
 ```bash
 
-`git clone https://github.com/fahridwisikhan/`
+`git clone https://github.com/DayrlDixon/sitta.ut/`
 
 ```
 
