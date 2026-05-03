@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tracking Pengiriman - SITTA UT</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <nav class="menu">
+        <ul style="align-items: center;">
+            <li><a href="dashboard.html"><img src="/TUGAS 1/assets/img/ut.png.webp" alt="Logo UT" style="max-width: 50px;"></a></li>
+            <li><a href="stock.html">Informasi Bahan Ajar</a></li>
+            <li><a href="tracking.html" class="active">Tracking Pengiriman</a></li>
+            <li class="dropdown">
+                <div>
+                    <a href="#" style="padding-right: 0px !important;">Laporan</a>
+                    <i class="fa fa-caret-down" style="color: #fff !important;"></i>
+                </div>
+                <div class="dropdown-content">
+                    <a href="#">Monitoring Progress DO Bahan Ajar</a>
+                    <a href="#">Rekap Bahan Ajar</a>
+                </div>
+            </li>
+            <li><a href="#">Histori Transaksi</a></li>
+        </ul>
+        <a id="logoutBtn">Logout</a>
+    </nav>
+
+    <div class="container">
+        <h2>Tracking Pengiriman</h2>
+
+        <div class="tracking-search">
+            <input type="text" id="inputDO" placeholder="Masukkan Nomor DO (Contoh: 2023001234)">
+            <button id="findBtn" class="btn-find">Cari Tracking</button>
+        </div>
+
+        <div id="trackingResult"></div>
+
+        <div class="tracking-info-box">
+            <h3>Data Tracking Tersedia:</h3>
+            <ul>
+                <li><strong>2023001234</strong> - Rina Wulandari - Status: Dalam Perjalanan</li>
+                <li><strong>2023005678</strong> - Agus Pranoto - Status: Dikirim</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SITTA UT. All rights reserved.</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

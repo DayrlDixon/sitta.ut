@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Stok Bahan Ajar - SITTA UT</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <nav class="menu">
+        <ul style="align-items: center;">
+            <li><a href="dashboard.html"><img src="/TUGAS 1/assets/img/ut.png.webp" alt="Logo UT" style="max-width: 50px;"></a></li>
+            <li><a href="stock.html" class="active">Informasi Bahan Ajar</a></li>
+            <li><a href="tracking.html">Tracking Pengiriman</a></li>
+            <li class="dropdown">
+                <div>
+                    <a href="#" style="padding-right: 0px !important;">Laporan</a>
+                    <i class="fa fa-caret-down" style="color: #fff !important;"></i>
+                </div>
+                <div class="dropdown-content">
+                    <a href="#">Monitoring Progress DO Bahan Ajar</a>
+                    <a href="#">Rekap Bahan Ajar</a>
+                </div>
+            </li>
+            <li><a href="#">Histori Transaksi</a></li>
+        </ul>
+        <a id="logoutBtn">Logout</a>
+    </nav>
+
+    <div class="container">
+        <h2>Informasi Stok Bahan Ajar</h2>
+
+        <div class="stock-form">
+            <h3>Tambah Stok Bahan Ajar</h3>
+            <form id="formTambah">
+                <input type="text" id="kode" placeholder="Kode Barang" required>
+                <input type="text" id="nama" placeholder="Nama Barang" required>
+                <input type="number" id="stok" placeholder="Jumlah Stok" required>
+                <input type="text" id="lokasi" placeholder="Kode Lokasi" required>
+                <input type="text" id="cover" placeholder="Path Gambar Cover" required>
+                <button type="submit" class="btn-add">Tambah Data</button>
+            </form>
+        </div>
+
+        <div class="stock-table">
+            <h3>Daftar Stok Bahan Ajar</h3>
+            <table id="tabelStok">
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Kode Barang</th>
+                        <th>Nama Barang</th>
+                        <th>Stok</th>
+                        <th>Lokasi</th>
+                        <th>Cover</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 SITTA UT. All rights reserved.</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/dataBahanAjar.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
